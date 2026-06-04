@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌐 SocialPlanet — Mini Social Post App
 
 A full-stack social posting application built with **React.js**, **Node.js + Express**, and **MongoDB Atlas**.
@@ -249,3 +250,6 @@ Go back to Render → your backend → Environment Variables → update `CLIENT_
 ## 📬 Contact
 
 For issues: hr@triplewsols.com
+=======
+# SocialPlanet
+>>>>>>> 659a792c6e8ffa93e9381c38a455b6a0d57ec8a2
