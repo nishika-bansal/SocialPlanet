@@ -251,5 +251,4 @@ Go back to Render → your backend → Environment Variables → update `CLIENT_
 
 For issues: hr@triplewsols.com
 =======
-# SocialPlanet
->>>>>>> 659a792c6e8ffa93e9381c38a455b6a0d57ec8a2
+
